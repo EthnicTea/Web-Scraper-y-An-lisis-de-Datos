@@ -1,0 +1,201 @@
+Marca,Modelo,Precio,Anio,Transmision,Combustible,kilometraje
+CHEVROLET,COLORADO,$19.500.000,2021,Automática,Gasolina,208.000 kms
+CHERY,TIGGO,$7.790.000,2022,Mecánica,Gasolina,46.842 kms
+BAIC,X55,$8.990.000,2021,Mecánica,Gasolina,56.001 kms
+HAVAL,DARGO,$19.790.000,2025,Automática,GNC,7.160 kms
+PEUGEOT,5008,$21.190.000,2023,Automática,Gasolina,38.501 kms
+SUZUKI,SWIFT,$10.290.000,2023,Mecánica,Gasolina,49.901 kms
+JAC,JS4,$8.990.000,2022,Mecánica,Gasolina,57.703 kms
+HYUNDAI,ACCENT,$9.690.000,2022,Mecánica,Gasolina,154.402 kms
+GREAT WALL,POER,$18.990.000,2025,Mecánica,Diésel,34.207 kms
+GREAT WALL,POER,$21.190.000,2024,Automática,Diésel,24.090 kms
+GREAT WALL,POER,$14.690.000,2022,Mecánica,Diésel,64.841 kms
+DFSK,SUV 560,$8.590.000,2021,Mecánica,Gasolina,64.011 kms
+CHANGAN,CX70,$10.990.000,2023,Automática,Gasolina,45.754 kms
+OPEL,CROSSLAND,$11.790.000,2023,Mecánica,Gasolina,32.660 kms
+MG,ZX,$8.690.000,2021,Mecánica,Gasolina,110.000 kms
+RENAULT,DOKKER,$5.300.000,2018,Mecánica,Diésel,215.410 kms
+RENAULT,DOKKER,$5.300.000,2018,Mecánica,Diésel,191.533 kms
+NISSAN,VERSA,$6.200.000,2012,Automática,Gasolina,165.000 kms
+CITROEN,DS5,$11.500.000,2016,Automática,Diésel,131.000 kms
+VOLVO,S40,$6.200.000,2012,Automática,Gasolina,133.000 kms
+FORD,EXPLORER,$28.400.000,2021,Automática,Gasolina,67.000 kms
+CHEVROLET,TRAVERSE,$28.900.000,2021,Automática,Gasolina,56.000 kms
+FORD,RANGER,$13.900.000,2020,Mecánica,Diésel,145.000 kms
+PEUGEOT,3008,$24.600.000,2024,Automática,Gasolina,11.000 kms
+MAZDA,CX-5,$11.900.000,2015,Automática,Gasolina,130.000 kms
+MERCEDES-BENZ,200,$21.900.000,2020,Automática,Gasolina,71.200 kms
+VOLKSWAGEN,AMAROK,$12.900.000,2014,Automática,Diésel,240.000 kms
+RENAULT,ARKANA,$15.800.000,2023,Automática,Gasolina,46.000 kms
+MG,ZS EV,$17.200.000,2023,Automática,Gasolina,25.000 kms
+RAM,1500,$34.600.000,2022,Automática,Gasolina,67.000 kms
+KIA,SONET,$11.900.000,2021,Automática,Gasolina,120.000 kms
+BMW,X3,$31.500.000,2019,Automática,Diésel,82.000 kms
+BMW,220d,$25.500.000,2022,Automática,Diésel,44.000 kms
+PEUGEOT,208,$10.750.000,2023,Mecánica,Gasolina,0 kms
+MITSUBISHI,MONTERO SPORT,$12.300.000,2016,Mecánica,Diésel,162.000 kms
+CAN-AM,MAVERICK,$8.900.000,2012,Automática,Gasolina,121 kms
+HONDA,LEGEND,$6.500.000,1998,Automática,Gasolina,198.000 kms
+LAND ROVER,RANGE ROVER,$5.500.000,1997,Mecánica,Gasolina,237.000 kms
+BMW,418,$20.600.000,2019,Automática,Gasolina,84.000 kms
+BMW,SERIE 5,$38.900.000,2021,Automática,Diésel,65.000 kms
+NISSAN,PATHFINDER,$9.990.000,2017,Automática,Gasolina,171.366 kms
+FIAT,500,$14.500.000,2014,Automática,Gasolina,45.000 kms
+AUDI,Q2,$18.990.000,2018,Automática,Gasolina,130.000 kms
+SUZUKI,ALTO,$4.190.000,2018,Mecánica,Gasolina,126.460 kms
+SUZUKI,SX4,$10.490.000,2017,Automática,Gasolina,60 kms
+MAZDA,CX-5,$17.990.000,2016,Automática,Diésel,88.178 kms
+FORD,FOCUS,$7.600.000,2013,Mecánica,Gasolina,90.586 kms
+OPEL,INSIGNIA,$10.000.000,2015,Automática,Gasolina,60.064 kms
+CHEVROLET,SONIC,$4.990.000,2015,Mecánica,Gasolina,90.000 kms
+KIA,RIO 4,$6.780.000,2018,Mecánica,Gasolina,139.000 kms
+BMW,116i,$11.000.000,2014,Mecánica,Gasolina,141.000 kms
+CHEVROLET,SAIL,$2.900.000,2013,Mecánica,Gasolina,319.000 kms
+HINO,XZU,$15.500.000,2015,Mecánica,Otro,234.474 kms
+HYUNDAI,H-1,$11.500.000,2012,Mecánica,Diésel,254.000 kms
+CITROEN,BERLINGO,$8.900.000,2018,Automática,Diésel,15.000 kms
+CITROEN,C-ELYSEE,$6.200.000,2016,Mecánica,Diésel,87.000 kms
+FORD,A,$10.590.000,2018,Automática,Gasolina,168.000 kms
+FORD,EXPLORER,$10.800.000,2014,Automática,Gasolina,199.000 kms
+BMW,316,$7.980.000,2012,Automática,Gasolina,161.750 kms
+HYUNDAI,GRAND I10,$4.990.000,2015,Mecánica,Gasolina,145.000 kms
+MAZDA,CX-5,$12.000.000,2017,Mecánica,Gasolina,237.000 kms
+CHEVROLET,TRACKER,$8.680.000,2017,Automática,Gasolina,36.729 kms
+MAZDA,BT-50,$13.990.000,2017,Mecánica,Diésel,87.000 kms
+GREAT WALL,VOLEEX C50,$5.490.000,2014,Mecánica,Gasolina,107.522 kms
+SUBARU,IMPREZA,$12.290.000,2018,Automática,Gasolina,67.289 kms
+MERCEDES-BENZ,200,$14.500.000,2014,Automática,Gasolina,94.000 kms
+NISSAN,X-TRAIL,$9.990.000,2016,Automática,Gasolina,134.000 kms
+FIAT,FULLBACK,$11.990.000,2017,Mecánica,Diésel,110.000 kms
+CITROEN,DS4,$7.990.000,2014,Automática,Gasolina,105.000 kms
+OPEL,ASTRA,$5.990.000,2013,Mecánica,Gasolina,164.000 kms
+FORD,RANGER,$10.000.000,2014,Mecánica,Diésel,220.000 kms
+TOYOTA,HILUX,$13.000.000,2018,Mecánica,Gasolina,191.000 kms
+FORD,EXPEDITION,$23.800.000,2017,Automática,Gasolina,160.000 kms
+SUZUKI,BALENO,$6.200.000,2017,Mecánica,Gasolina,80.000 kms
+PEUGEOT,BOXER,$11.000.000,2018,Mecánica,Diésel,140.000 kms
+MAZDA,CX-5,$12.000.000,2015,Automática,Gasolina,111.000 kms
+SUBARU,4WD,$9.800.000,2015,Automática,Gasolina,147.530 kms
+MERCEDES-BENZ,C 250,US$80.000,2017,Automática,Gasolina,50.000 kms
+CHEVROLET,NQR,$19.500.000,2016,Mecánica,Diésel,520.000 kms
+MAZDA,3 SEDAN,$8.400.000,2015,Mecánica,Gasolina,116.000 kms
+KIA,RIO 5,$7.490.000,2014,Automática,Gasolina,124.000 kms
+FORD,ESCAPE,$9.680.000,2017,Automática,Gasolina,100.400 kms
+TOYOTA,RUSH,$9.990.000,2018,Mecánica,Gasolina,103.000 kms
+HYUNDAI,ACCENT,$6.690.000,2014,Mecánica,Gasolina,101.677 kms
+PEUGEOT,BOXER,$9.000.000,2014,Mecánica,Diésel,309.213 kms
+HYUNDAI,SANTA FE,$13.980.000,2017,Automática,Gasolina,82.000 kms
+KIA,RIO 5,$9.490.000,2018,Mecánica,Gasolina,71.600 kms
+NISSAN,MURANO,$13.890.000,2018,Automática,Gasolina,91.000 kms
+SUBARU,FORESTER,$12.880.000,2017,Automática,Gasolina,84.867 kms
+SUBARU,XV,$13.980.000,2017,Automática,Gasolina,100.000 kms
+HYUNDAI,H-1,$7.490.000,2013,Mecánica,Diésel,560.000 kms
+FORD,ECOSPORT,$8.200.000,2018,Mecánica,Gasolina,110.000 kms
+MERCEDES-BENZ,SPRINTER,$28.000.000,2017,Mecánica,Diésel,344.500 kms
+CHEVROLET,TRACKER,$5.800.000,2016,Mecánica,Gasolina,113.000 kms
+MINI,COUNTRYMAN,$13.500.000,2015,Automática,Gasolina,109.430 kms
+NISSAN,QASHQAI,$7.500.000,2013,Automática,Gasolina,128.000 kms
+HYUNDAI,ACCENT,$5.500.000,2014,Mecánica,Gasolina,114.930 kms
+HYUNDAI,ACCENT,$4.950.000,2012,Automática,Gasolina,160.000 kms
+KIA,FAMILY WAGON,$7.000.000,2016,Automática,Gasolina,208.585 kms
+BYD,F0,$2.000.000,2013,Mecánica,Gasolina,192.000 kms
+MAZDA,3 SPORT,$11.680.000,2015,Automática,Gasolina,84.800 kms
+MERCEDES-BENZ,ML 350,$22.990.000,2014,Automática,Diésel,152.000 kms
+SUZUKI,S-CROSS,$9.990.000,2017,Automática,Gasolina,62.500 kms
+RAM,1500,$18.990.000,2016,Automática,Gasolina,112.000 kms
+CHEVROLET,SAIL,$5.600.000,2018,Mecánica,Gasolina,111.942 kms
+KIA,SPORTAGE,$13.680.000,2018,Automática,Gasolina,145.400 kms
+SUZUKI,S-CROSS,$10.990.000,2018,Automática,Gasolina,87.000 kms
+HYUNDAI,GRAND I10,$7.680.000,2016,Mecánica,Gasolina,76.200 kms
+SUZUKI,S-CROSS,$9.290.000,2017,Mecánica,Gasolina,122.300 kms
+JEEP,WRANGLER,$26.980.000,2017,Automática,Diésel,149.000 kms
+BMW,316,$14.000.000,2015,Automática,Gasolina,127.000 kms
+PEUGEOT,BOXER,$9.300.000,2012,Mecánica,Diésel,250.250 kms
+MITSUBISHI,L200,$10.000.000,2017,Mecánica,Diésel,165.000 kms
+MERCEDES-BENZ,B 180,$8.100.000,2013,Mecánica,Gasolina,172.000 kms
+MERCEDES-BENZ,250,$20.000.000,2015,Automática,Gasolina,115.000 kms
+PEUGEOT,308,$5.990.000,2015,Mecánica,Diésel,377.000 kms
+MERCEDES-BENZ,VITO,$7.500.000,2016,Mecánica,Diésel,368.000 kms
+SUZUKI,DZIRE,$5.900.000,2018,Mecánica,Gasolina,180.000 kms
+SUZUKI,GRAND VITARA,$7.500.000,2012,Mecánica,Gasolina,109.000 kms
+PEUGEOT,3008,$15.590.000,2018,Mecánica,Diésel,111 kms
+KIA,RIO 5,$6.980.000,2014,Mecánica,Gasolina,140.000 kms
+PEUGEOT,2008,$8.300.000,2016,Automática,Gasolina,99.969 kms
+SUBARU,IMPREZA,$11.490.000,2016,Automática,Gasolina,81.000 kms
+FIAT,500X,$7.890.000,2018,Mecánica,Gasolina,89.880 kms
+MAZDA,3 SPORT,$13.990.000,2018,Mecánica,Gasolina,106.000 kms
+MG,350,$4.490.000,2014,Mecánica,Gasolina,87.000 kms
+CHEVROLET,TRACKER,$7.990.000,2017,Mecánica,Gasolina,115.000 kms
+CHEVROLET,CAPTIVA,$11.570.000,2012,Automática,Gasolina,50.000 kms
+MERCEDES-BENZ,A 200,$14.900.000,2015,Automática,Gasolina,57.600 kms
+SUBARU,IMPREZA,$11.490.000,2017,Automática,Gasolina,145.000 kms
+CHEVROLET,SAIL,$5.999.990,2016,Mecánica,Gasolina,0 kms
+HONDA,CIVIC,$8.500.000,2013,Automática,Gasolina,148.000 kms
+MAZDA,CX-5,$11.000.000,2015,Automática,Gasolina,98.000 kms
+TOYOTA,4RUNNER,$13.000.000,2013,Automática,Gasolina,296.000 kms
+JEEP,COMPASS,$6.500.000,2012,Automática,Gasolina,150.289 kms
+RENAULT,DUSTER,$5.700.000,2012,Mecánica,Gasolina,124.000 kms
+MITSUBISHI,MONTERO SPORT,$20.500.000,2018,Mecánica,Diésel,170.000 kms
+RENAULT,CLIO IV,$7.490.000,2017,Mecánica,Gasolina,70.000 kms
+KIA,CARENS,$9.800.000,2018,Mecánica,Gasolina,90.000 kms
+KIA,CERATO,$5.200.000,2013,Mecánica,Gasolina,302.000 kms
+PEUGEOT,3008,$13.890.000,2018,Automática,Gasolina,84.988 kms
+MERCEDES-BENZ,GLE 250D,$27.970.000,2017,Automática,Diésel,92.536 kms
+MITSUBISHI,OUTLANDER,$10.990.000,2016,Automática,Gasolina,68.000 kms
+PEUGEOT,3008,$10.990.000,2018,Mecánica,Diésel,115.800 kms
+MAZDA,2 SPORT,$6.480.000,2015,Mecánica,Gasolina,108.324 kms
+VOLVO,V40,$10.900.000,2018,Automática,Gasolina,124.000 kms
+NISSAN,PATHFINDER,$11.790.000,2016,Automática,Gasolina,121.800 kms
+VOLVO,XC60,$9.890.000,2014,Automática,Diésel,204.000 kms
+SUBARU,FORESTER,$15.990.000,2018,Automática,Gasolina,96.185 kms
+CHEVROLET,TAHOE,$20.490.000,2014,Automática,Gasolina,90.419 kms
+BYD,F0,$3.980.000,2014,Mecánica,Gasolina,107.000 kms
+JAC,JS3,$7.290.000,2018,Mecánica,Gasolina,55.700 kms
+MG,3,$5.280.000,2017,Mecánica,Gasolina,143.800 kms
+CHANGAN,CS35,$7.600.000,2017,Mecánica,Gasolina,70.000 kms
+SUBARU,GL,$13.990.000,2015,Automática,Gasolina,130.000 kms
+KIA,MORNING,$3.200.000,2014,Mecánica,Gasolina,224.000 kms
+CHEVROLET,SPARK GT,$5.000,2018,Automática,Gasolina,87.000 kms
+VOLVO,S40,$7.500.000,2012,Mecánica,Diésel,169.000 kms
+NISSAN,180,$9.500.000,2018,Automática,Gasolina,103.708 kms
+PEUGEOT,301,$6.000.000,2018,Mecánica,Diésel,202.000 kms
+JEEP,CHEROKEE,$16.980.000,2015,Automática,Gasolina,97.000 kms
+VOLKSWAGEN,VOYAGE,$5.990.000,2014,Mecánica,Gasolina,14.597 kms
+CHEVROLET,SPARK GT,$6.280.000,2018,Mecánica,Gasolina,94.900 kms
+HYUNDAI,TUCSON,$7.680.000,2012,Mecánica,Gasolina,147.200 kms
+JEEP,RENEGADE,$9.980.000,2018,Mecánica,Gasolina,69.200 kms
+PEUGEOT,PARTNER,$7.380.000,2018,Mecánica,Diésel,113.716 kms
+VOLVO,XC60,$15.790.000,2017,Automática,Gasolina,93.894 kms
+CHEVROLET,TRACKER,$9.490.000,2018,Automática,Gasolina,61.593 kms
+NISSAN,KICKS,$10.990.000,2017,Automática,Gasolina,86.000 kms
+FIAT,STRADA,$6.690.000,2018,Mecánica,Gasolina,147.000 kms
+DODGE,JOURNEY,$7.480.000,2014,Automática,Gasolina,198.268 kms
+FORD,F-150,$23.990.000,2017,Automática,Gasolina,89.200 kms
+TOYOTA,RAV4,$8.980.000,2014,Mecánica,Gasolina,182.700 kms
+HONDA,CR-V,$14.590.000,2018,Automática,Gasolina,155.652 kms
+CHEVROLET,CRUZE,$7.100.000,2015,Automática,Gasolina,108.500 kms
+CHEVROLET,CAPTIVA,$9.450.000,2018,Mecánica,Diésel,162.791 kms
+JEEP,COMPASS,$14.980.000,2018,Automática,Gasolina,80.000 kms
+SUZUKI,GRAND VITARA,$10.470.000,2016,Automática,Gasolina,93.000 kms
+BMW,235,$23.000.000,2015,Automática,Gasolina,98.554 kms
+BMW,420,$19.490.000,2015,Automática,Gasolina,84.000 kms
+FORD,FOCUS,$6.800.000,2013,Automática,Gasolina,115.882 kms
+MAZDA,2 SEDAN,$9.290.000,2017,Automática,Gasolina,84.591 kms
+SUZUKI,SWIFT,$7.100.000,2015,Mecánica,Gasolina,42.000 kms
+MERCEDES-BENZ,GLE 350d,$28.970.000,2016,Automática,Diésel,157.000 kms
+VOLVO,XC60,$10.890.000,2015,Automática,Gasolina,108.877 kms
+SUZUKI,BALENO,$7.490.000,2016,Mecánica,Gasolina,150.873 kms
+RENAULT,DOKKER,$5.500.000,2018,Secuencial,Diésel,224.301 kms
+RENAULT,DOKKER,$4.600.000,2018,Mecánica,Gasolina,174.714 kms
+RENAULT,DOKKER,$4.600.000,2018,Mecánica,Diésel,177 kms
+NISSAN,X-TRAIL,$7.990.000,2014,Automática,Gasolina,126.665 kms
+MITSUBISHI,L200,$13.100.000,2017,Mecánica,Diésel,169.372 kms
+MERCEDES-BENZ,VITO,$7.200.000,2017,Mecánica,Diésel,134.693 kms
+MERCEDES-BENZ,VITO,$7.200.000,2017,Mecánica,Diésel,116.529 kms
+MERCEDES-BENZ,VITO,$7.200.000,2017,Mecánica,Diésel,195.592 kms
+MERCEDES-BENZ,VITO,$6.200.000,2013,Mecánica,Diésel,202.000 kms
+MERCEDES-BENZ,VITO,$6.200.000,2013,Mecánica,Diésel,298.872 kms
+MACK,GU 813 E,$23.800.000,2012,Automática,Diésel,0 kms
+LEMKEN,RUBIN 9/400,$7.800.000,2015,Mecánica,Diésel,2.669 kms
+JOHN DEERE,5075E,$20.800.000,2017,Mecánica,Diésel,5.515 kms
+GREAT WALL,WINGLE,$5.100.000,2017,Mecánica,Diésel,290.405 kms
